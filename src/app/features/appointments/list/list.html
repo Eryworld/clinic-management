@@ -1,1 +1,9 @@
-<p>list works!</p>
+<section aria-labelledby="appointment-status-title">
+  <h1 id="appointment-status-title">Estados de citas médicas</h1>
+  <p>Clasificación de los estados del ciclo de atención.</p>
+  <ul>
+    @for (status of statuses; track status) {
+      <li>{{ status }} — {{ isFinal(status) ? 'Finalizada' : 'Activa' }}</li>
+    }
+  </ul>
+</section>
